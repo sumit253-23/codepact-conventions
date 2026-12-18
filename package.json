@@ -8,7 +8,7 @@
     "node": ">=20.0.0"
   },
   "scripts": {
-    "test": "node --test test/rules.test.js test/scan.test.js test/cli.test.js test/examples.test.js",
+    "test": "node --test test/rules.test.js test/scan.test.js test/cli.test.js test/examples.test.js test/schema.test.js",
     "lint": "python scripts/ci_checks.py",
     "security": "npm audit --audit-level=high",
     "check:valid": "node bin/validate-config.js examples/valid.codepact.config.json --strict",
